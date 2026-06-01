@@ -1,0 +1,22 @@
+{
+  "name": "paralelo",
+  "version": "1.0.0",
+  "description": "Demonstracao de worker_threads no Node.js",
+  "type": "module",
+  "scripts": {
+    "start:sequencial": "tsx src/sequencial.ts",
+    "start:paralelo": "tsx src/paralelo.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.3",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
